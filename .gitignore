@@ -11,6 +11,7 @@ anime-list.xml
 # Ignore an entire folder
 node_modules/
 homeassistance/config/
+wud-store/
 .vscode/
 **/cache/
 **/config/
