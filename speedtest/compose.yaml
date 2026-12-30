@@ -12,6 +12,8 @@ services:
       - APP_KEY=base64:MhR5WvZSgr37sbMYprU/lqo3MWiZUnsBKvqa5DPtO9o=
       - APP_URL=https://speed.twayana.duckdns.org
       - DB_CONNECTION=sqlite
+      - TZ=Asia/Kathmandu
+      - DISPLAY_TIMEZONE=Asia/Kathmandu
     volumes:
       - ./data:/config
       - ./ssl-keys:/config/keys
