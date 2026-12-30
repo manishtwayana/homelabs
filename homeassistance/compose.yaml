@@ -10,3 +10,13 @@ services:
       - TZ=Pacific/Auckland
     restart: unless-stopped
     network_mode: host
+    
+  esphome:
+    container_name: esphome
+    image: ghcr.io/esphome/esphome
+    volumes:
+      - ./esphome/config:/config
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+    privileged: true
+    network_mode: host
